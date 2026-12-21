@@ -1,0 +1,53 @@
+{
+  "kind": "gpu",
+  "complete_cases": 24,
+  "expected_cases": 24,
+  "smoke_differences": 0,
+  "request_failures": 0,
+  "ready_for_manual_gpu_acceptance": true,
+  "warm_fresh_prefix_controls": [
+    {
+      "round": 1,
+      "concurrency": 1,
+      "shared": 0.875,
+      "low": 0.0,
+      "passed": true
+    },
+    {
+      "round": 1,
+      "concurrency": 8,
+      "shared": 0.875,
+      "low": 0.0,
+      "passed": true
+    },
+    {
+      "round": 2,
+      "concurrency": 1,
+      "shared": 0.875,
+      "low": 0.0,
+      "passed": true
+    },
+    {
+      "round": 2,
+      "concurrency": 8,
+      "shared": 0.875,
+      "low": 0.0,
+      "passed": true
+    },
+    {
+      "round": 3,
+      "concurrency": 1,
+      "shared": 0.875,
+      "low": 0.0,
+      "passed": true
+    },
+    {
+      "round": 3,
+      "concurrency": 8,
+      "shared": 0.875,
+      "low": 0.0,
+      "passed": true
+    }
+  ],
+  "failed_cases": []
+}

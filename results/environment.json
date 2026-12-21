@@ -1,0 +1,20 @@
+{
+  "utc": "2026-12-18T00:53:24.224139+00:00",
+  "platform": "Linux-5.15.0-86-generic-x86_64-with-glibc2.35",
+  "python": "3.12.3 | packaged by Anaconda, Inc. | (main, May  6 2024, 19:46:43) [GCC 11.2.0]",
+  "vllm": "0.10.2",
+  "torch": "2.8.0+cu128",
+  "torch_cuda": "12.8",
+  "device": "Tesla T4",
+  "compute_capability": [
+    7,
+    5
+  ],
+  "attention_backend": "TRITON_ATTN_VLLM_V1",
+  "source_sha256": {
+    "benchmark.py": "ecd7ca367234fe0d1b574954146625924006390d175148aa99b5137ecfce96e9",
+    "workload.py": "9f7de84849a7027ab9e83390fb3fd42642b26d5fce63511d30248ee00233fc85",
+    "replay.py": "d9488518d06c263f46fe4cc3b9606306df898f96c53775eb95240407be71a764",
+    "summarize.py": "6a684734d1293e929812cd55d595023cfbe5f87200621aa2835d9d8369b15c5f"
+  }
+}
